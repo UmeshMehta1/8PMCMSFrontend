@@ -1,10 +1,11 @@
 import React from "react";
 import "./navbar.css";
+import { Link } from "react-router-dom";
 const Navbar = () => {
   return (
     <nav>
       <a href="#">Home</a>
-      <button class="btn">Add</button>
+      <Link to={"/createblogs"}>Add Blog</Link>
     </nav>
   );
 };
